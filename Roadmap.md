@@ -1,5 +1,4 @@
-# Roadmap for 1.2
-
+## Version 1.2
 * [ ] Transient loading [#66](https://github.com/laochailan/taisei/issues/66)
 * [ ] BGM
 * [ ] more sounds
