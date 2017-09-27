@@ -1,8 +1,6 @@
 ## Version 1.2
-* [x] Transient loading [#66](https://github.com/laochailan/taisei/issues/66)
-* [ ] BGM
-* [ ] more sounds
-* [x] Marisa/Youmu dialog graphics replacements (WIP)
-* [x] Make Stage 1 look prettier
-* [ ] Extra spells [#65](https://github.com/laochailan/taisei/pull/65)
-* [ ] The great Rebalancing (so everybody can beat easy)
+* [ ] BGM & sounds …
+* [ ] Documentation?
+* [ ] Extra Stage
+* [ ] Better event system (#emojiusernames)
+* [ ] Ending images
