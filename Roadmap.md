@@ -2,5 +2,5 @@
 * [ ] BGM & sounds …
 * [ ] Documentation?
 * [ ] Extra Stage
-* [ ] Better event system (#emojiusernames)
+* [x] Better event system (#emojiusernames)
 * [ ] Ending images
