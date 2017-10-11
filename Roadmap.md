@@ -4,7 +4,7 @@
     * [x] Stage 1
     * [x] Stage 1 Boss
     * [x] Stage 2
-    * [ ] Stage 2 Boss
+    * [x] Stage 2 Boss
     * [ ] Stage 3
     * [ ] Stage 3 Boss
     * [ ] Stage 4
