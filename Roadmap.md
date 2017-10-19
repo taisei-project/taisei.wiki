@@ -5,8 +5,8 @@
     * [x] Stage 1 Boss
     * [x] Stage 2
     * [x] Stage 2 Boss
-    * [ ] Stage 3
-    * [ ] Stage 3 Boss
+    * [x] Stage 3
+    * [x] Stage 3 Boss
     * [ ] Stage 4
     * [ ] Stage 4 Boss
     * [ ] Stage 5
@@ -21,7 +21,7 @@
 * [ ] SFX:
     * [x] Stage 1
     * [x] Stage 2
-    * [ ] Stage 3
+    * [x] Stage 3
     * [ ] Stage 4
     * [ ] Stage 5
     * [ ] Stage 6
