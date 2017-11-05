@@ -7,9 +7,9 @@
     * [x] Stage 2 Boss
     * [x] Stage 3
     * [x] Stage 3 Boss
-    * [ ] Stage 4
-    * [ ] Stage 4 Boss
-    * [ ] Stage 5
+    * [x] Stage 4
+    * [x] Stage 4 Boss
+    * [x] Stage 5
     * [ ] Stage 5 Boss
     * [ ] Stage 6
     * [ ] Stage 6 Boss
@@ -30,9 +30,9 @@
 * [ ] Extra Stage
 * [x] Better event system (#emojiusernames)
 * [ ] Ending images
-* [ ] Sprite animations
+* [x] Sprite animations
 * [ ] Args for boss attacks, no static variables please
-* [ ] Redesign stage 3
+* [x] Redesign stage 3
 * [ ] Rebalance shotmodes
 * [x] Accurate framerate limiter and counter
 * [x] Associate replay files with Taisei so you can double-click to watch them (Linux)
@@ -42,8 +42,8 @@
 * [ ] Update credits (yes, they were already updated, but not enough)
 
 ### Small fry
-* Iku non-spell 2 laser glitch (go to the very left)
-* Make the turning bullets in stage 2 wriggle a bit less frustrating/dangerous/random
+* [x] Iku non-spell 2 laser glitch (go to the very left)
+* [x] Make the turning bullets in stage 2 wriggle a bit less frustrating/dangerous/random
 * Cards have low time limits:
   + wheel of fortune
   + walachia
