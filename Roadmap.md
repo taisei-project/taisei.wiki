@@ -42,8 +42,6 @@
 * [ ] Update credits (yes, they were already updated, but not enough)
 
 ### Small fry
-* [x] Iku non-spell 2 laser glitch (go to the very left)
-* [x] Make the turning bullets in stage 2 wriggle a bit less frustrating/dangerous/random
 * Cards have low time limits:
   + wheel of fortune
   + walachia
