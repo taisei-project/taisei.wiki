@@ -27,9 +27,7 @@
     * [ ] Stage 6
     * [ ] Extra Stage
 * [ ] Documentation?
-* [ ] Extra Stage
 * [x] Better event system (#emojiusernames)
-* [ ] Ending images
 * [x] Sprite animations
 * [ ] Args for boss attacks, no static variables please
 * [x] Redesign stage 3
