@@ -1,6 +1,6 @@
 ## Version 1.2
 * [ ] BGM:
-    * [ ] Title
+    * [x] Title
     * [x] Stage 1
     * [x] Stage 1 Boss
     * [x] Stage 2
@@ -10,8 +10,8 @@
     * [x] Stage 4
     * [x] Stage 4 Boss
     * [x] Stage 5
-    * [ ] Stage 5 Boss
-    * [ ] Stage 6
+    * [x] Stage 5 Boss
+    * [x] Stage 6
     * [ ] Stage 6 Boss
     * [ ] Extra Stage
     * [ ] Extra Stage Boss
