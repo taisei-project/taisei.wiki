@@ -11,38 +11,27 @@
     * [x] Stage 4 Boss
     * [x] Stage 5
     * [x] Stage 5 Boss
-    * [x] Stage 6
-    * [ ] Stage 6 Boss
-    * [ ] Extra Stage
-    * [ ] Extra Stage Boss
+    * [ ] Stage 6
+    * [X] Stage 6 Boss
     * [ ] Game Over
-    * [ ] Ending
-    * [ ] Credits
-* [ ] SFX:
+    * [X] Ending
+    * [X] Credits
+* [X] SFX:
     * [x] Stage 1
     * [x] Stage 2
     * [x] Stage 3
-    * [ ] Stage 4
-    * [ ] Stage 5
-    * [ ] Stage 6
-    * [ ] Extra Stage
+    * [X] Stage 4
+    * [X] Stage 5
+    * [X] Stage 6
 * [ ] Documentation?
 * [x] Better event system (#emojiusernames)
 * [x] Sprite animations
 * [ ] Args for boss attacks, no static variables please
 * [x] Redesign stage 3
-* [ ] Rebalance shotmodes
+* [X] Rebalance shotmodes
 * [x] Accurate framerate limiter and counter
 * [x] Associate replay files with Taisei so you can double-click to watch them (Linux)
 * [x] Associate replay files with Taisei so you can double-click to watch them (Windows)
 * [ ] Associate replay files with Taisei so you can double-click to watch them (macOS)
 * [x] Improve YoumuA controls
-* [ ] Update credits (yes, they were already updated, but not enough)
-
-### Small fry
-* Cards have low time limits:
-  + wheel of fortune
-  + walachia
-  + the iku one with building up danmaku lightnings
-* Hina lottery lets you get away with no dodging sometimes. maybe rig the luck in a funny way
-* Too many bombs, too little lives
+* [X] Update credits (yes, they were already updated, but not enough)
